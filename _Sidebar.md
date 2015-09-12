@@ -1,3 +1,8 @@
 [Home](https://github.com/Roger-luo/taxi2015/wiki/home)
 * [Class Overview](https://github.com/Roger-luo/taxi2015/wiki/class-overview)
   * [Position](https://github.com/Roger-luo/taxi2015/wiki/position)
+  * [Passenger](https://github.com/Roger-luo/taxi2015/wiki/passenger)
+  * [Taxi](https://github.com/Roger-luo/taxi2015/wiki/taxi)
+  * [TaxiPool](https://github.com/Roger-luo/taxi2015/wiki/taxipool)
+  * [RecommendList](https://github.com/Roger-luo/taxi2015/wiki/recommendlist)
+  * [CityMap](https://github.com/Roger-luo/taxi2015/wiki/citymap)
